@@ -1,0 +1,7 @@
+easyocr
+torch
+opencv-python
+pandas
+numpy
+streamlit
+matplotlib
